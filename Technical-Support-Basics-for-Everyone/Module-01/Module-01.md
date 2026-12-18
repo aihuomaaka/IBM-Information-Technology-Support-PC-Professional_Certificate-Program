@@ -2,12 +2,12 @@
 
 ### About the Course
 By the end of this course, you will be able to:
-- Describe and develop a customer service and support mindset
-- Define the levels of IT support and the escalation matrix
-- Explore the features and benefits of ticketing systems
-- Identify support tools and systems used in technical support
-- Explore various tech support roles and responsibilities, including service level agreement responsibilities
-- Recognize the career paths and progression in Technical Support
+- Describe and develop a customer service and support mindset.
+- Define the levels of IT support and the escalation matrix.
+- Explore the features and benefits of ticketing systems.
+- Identify support tools and systems used in technical support.
+- Explore various tech support roles and responsibilities, including service level agreement responsibilities.
+- Recognize the career paths and progression in Technical Support.
 
 ### What is Technical Support?
 This is also known as tech support, IT support, or computer support professionals. Skills demonstrated include: discussing technology-related topics and problems, installing and configuring hardware and software, and troubleshooting, diagnosing and resolving technical issues.
@@ -19,98 +19,95 @@ Technical support professionals are also good at listening to problems and offer
 Technical support do all that customer service does and go even further. They listen to understand how the problem can be solved and focuses on resolving technical issues quickly and effectively.
 
 ### Why Do Companies Use Technical Support?
-- Troubleshooting and fixing technical issues
-- Setting up accounts for new users and employees
-- Repairing and replacing computers and tools
-- Assisting with network security and firewalls
-- Training users on how to use hardware and software
-- Logging and tracking reported problems and actions taken
-- Fostering positive relationships with clients and potential customers
+- Troubleshooting and fixing technical issues.
+- Setting up accounts for new users and employees.
+- Repairing and replacing computers and tools.
+- Assisting with network security and firewalls.
+- Training users on how to use hardware and software.
+- Logging and tracking reported problems and actions taken.
+- Fostering positive relationships with clients and potential customers.
 
 ### Why is Technical Support Important?
-- It allows companies provide helpful solutions to their customers
-- Positive experiences = increase in business
-- Companies with more helpful technical support are viewed as more trustworthy by customers
-- As a result, this leads to increased customer retention
-- It also helps companies to track and troubleshoot their technologies
-- This can, in turn, lead to product improvement which helps companies develop more desirable products
+- It allows companies provide helpful solutions to their customers.
+- Positive experiences = increase in business.
+- Companies with more helpful technical support are viewed as more trustworthy by customers.
+- As a result, this leads to increased customer retention.
+- It also helps companies to track and troubleshoot their technologies.
+- This can, in turn, lead to product improvement which helps companies develop more desirable products.
 
 ### Why Should You Choose Technical Support?
-- Learn more about technology, especially technology specific to your company
-- Learn effective techniques for solving problems or refine the skills you already have
-- Develop your professional skills using technology like phones, email, live chat, social media, and online community forums
-- Build transferrable skills like sales, marketing, and product development
-- Learn to network in your company and how seek out what you need
-- Open the door to many other opportunities and paths in technology-related careers
+- Learn more about technology, especially technology specific to your company.
+- Learn effective techniques for solving problems or refine the skills you already have.
+- Develop your professional skills using technology like phones, email, live chat, social media, and online community forums.
+- Build transferrable skills like sales, marketing, and product development.
+- Learn to network in your company and how seek out what you need.
+- Open the door to many other opportunities and paths in technology-related careers.
 
 ### Many Names of Technical Support
-- Technical support representative
-- Customer support representative
-- Technical/IT support technician
-- Desktop support technician
-- IT help desk support specialist
-- Desktop/IT support analyst
-
-<br>
+- Technical support representative.
+- Customer support representative.
+- Technical/IT support technician.
+- Desktop support technician.
+- IT help desk support specialist.
+- Desktop/IT support analyst.
 
 **People who succeed have:**
-- Good customer service skills
-- Strong critical thinking skills
-- A deep interest in new and developing technology
-- The ability to get to the root of customers’ problems quickly
-- The patience to help customers through a series of actions to resolve a problem
+- Good customer service skills.
+- Strong critical thinking skills.
+- A deep interest in new and developing technology.
+- The ability to get to the root of customers’ problems quickly.
+- The patience to help customers through a series of actions to resolve a problem.
 
 ### Help Desk & Desktop Support Technicians
 These technicians specialize in:
-- Diagnosing and resolving computer and software issues
-- Installing new technologies and training users on how to effectively use the technology
-- Providing remote and on-site technical support to clients, customers, and even coworkers
-- Backing up and restoring database files, and
-- Maintaining and updating operating systems
+- Diagnosing and resolving computer and software issues.
+- Installing new technologies and training users on how to effectively use the technology.
+- Providing remote and on-site technical support to clients, customers, and even coworkers.
+- Backing up and restoring database files.
+- Maintaining and updating operating systems.
 
 ### Technical Support Specialists and Engineers
-- Testing and maintaining equipment and software
-- Trying out new systems and programs
-- Communicating with clients about technology use
-- Training users on how to use new hardware and applications
-- Using ticketing systems to document hardware and software changes and solutions
+- Testing and maintaining equipment and software.
+- Trying out new systems and programs.
+- Communicating with clients about technology use.
+- Training users on how to use new hardware and applications.
+- Using ticketing systems to document hardware and software changes and solutions.
 
 ### IT Support Analysts and Specialists
-- Providing IT assistance to staff and customers
-- Developing procedures for reoccurring problems
-- Evaluating and resolving complex problems
-- Troubleshooting more complicated hardware and software issues
-- Maintaining databases and ensuring system security
+- Providing IT assistance to staff and customers.
+- Developing procedures for reoccurring problems.
+- Evaluating and resolving complex problems.
+- Troubleshooting more complicated hardware and software issues.
+- Maintaining databases and ensuring system security.
 
 ### Service Desk Technicians and Analysts
-- Answering IT support requests
-- Resolving IT issues and concerns
-- Communicating with clients on updates and resolutions
-- Documenting and maintaining service desk processes
+- Answering IT support requests.
+- Resolving IT issues and concerns.
+- Communicating with clients on updates and resolutions.
+- Documenting and maintaining service desk processes.
 - Performing system installations and updates.
 
 ### Day-To-Day Activities In a Technical Support Role
-- You start your workday by signing in to work and starting all applications and programs
-that you support
-- You read messages, and notifications, and check for issues or critical problems
-- You learn about new technology, updates, and any possible changes
-- You help customers through phone, email, live chat, discussion forums, or social media
-- You assist with password resets, walkthroughs, installations or reinstallations, and escalations,
-if needed
-- You use your company’s ticketing system to log and track your solutions
+- You start your workday by signing in to work and starting all applications and programs that you support.
+- You read messages, and notifications, and check for issues or critical problems.
+- You learn about new technology, updates, and any possible changes.
+- You help customers through phone, email, live chat, discussion forums, or social media.
+- You assist with password resets, walkthroughs, installations or reinstallations, and escalations if needed.
+- You use your company’s ticketing system to log and track your solutions.
 
 ### Introduction To IT Infrastructure
 IT infrastructure, refers to the parts needed to run and manage an IT organization.
-IT infrastructure contains:
-- Both physical and virtual spaces for transferring, storing, managing, and analyzing information
-- It also provides critical services or resources to customers
-- IT infrastructures also allow businesses to reduce issues related to connectivity, cyber safety, and productivity
 
-The essential components of a solid IT infrastructure are hardware, software, and network
+IT infrastructure contains:
+- Both physical and virtual spaces for transferring, storing, managing, and analyzing information.
+- It also provides critical services or resources to customers.
+- IT infrastructures also allow businesses to reduce issues related to connectivity, cyber safety, and productivity.
+
+The essential components of a solid IT infrastructure are hardware, software, and network.
+
 **Hardware** refers to the physical machines and devices that help the infrastructure run correctly. Hardware includes: personal computers, mobile devices,servers, data centers, hubs and routers, and switches.
 
-**Software** refers to the applications and programs used by a company, both for the company and for its customers. Software includes: content management systems (CMS), customer relationship management (CRM), enterprise resource planning (ERP), additional collaboration, productivity, and business-specific apps, web servers, and operating systems, which are critical for connecting a company’s hardware to the
-network.
+**Software** refers to the applications and programs used by a company, both for the company and for its customers. Software includes: content management systems (CMS), customer relationship management (CRM), enterprise resource planning (ERP), additional collaboration, productivity, and business-specific apps, web servers, and operating systems, which are critical for connecting a company’s hardware to the network.
 
 **Network** refers to everything needed for the company to communicate both within
 and outside of the company. It is the system that links all information technology elements and the connected devices. The network includes: Routers, servers, data centers, hubs, and switches. These work together with security software to reduce the threat of data breaches or damage to company information.
@@ -142,7 +139,7 @@ In a cloud-based environment, the infrastructure is hosted remotely by a third-p
 
 <figure>
     <figcaption style="text-align: left; font-size: 14px; font-weight: bold">
-        Evolution of IT Support: From On-Premises to Cloud:
+        Evolution of IT Support: From On-Premises to Cloud
     </figcaption>
     <img src = "./Module-01-images/Evolution-of-IT-Support.png" alt = "Evolution of IT Support: From On-Premises to Cloud">
 </figure>
@@ -172,7 +169,7 @@ In a cloud-based environment, the infrastructure is hosted remotely by a third-p
 
 <figure>
     <figcaption style="text-align: left; font-size: 14px; font-weight: bold">
-        Understanding Cloud Computing Terms:
+        Understanding Cloud Computing Terms
     </figcaption>
     <img src = "./Module-01-images/Understanding-cloud-computing.png" alt = "Understanding Cloud Computing Terms">
 </figure>
