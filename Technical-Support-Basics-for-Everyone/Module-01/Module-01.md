@@ -1,4 +1,4 @@
-# Module 1 - Welcome and Industry Professional' Guide to Technical Support
+# Module 1 - Welcome and Industry Professionals' Guide to Technical Support
 
 ### About the Course
 By the end of this course, you will be able to:
