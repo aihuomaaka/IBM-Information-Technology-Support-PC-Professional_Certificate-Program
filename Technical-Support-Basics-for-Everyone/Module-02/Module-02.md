@@ -167,7 +167,7 @@ A performance evaluation is a chance for your supervisor to review how you, the 
 - Communicate changes in policies to organization management.
 - Manage and train teams.
 
-<span style="color: #ff00c3;">You can develop cross-skills to move to other roles you’re more passionate about.</span>
+==You can develop cross-skills to move to other roles you’re more passionate about.==
 
 ### Industry Certifications For Technical Support
 - They are awarded after a person passes an exam that certifies he or she meets industry standards for skills and knowledge.

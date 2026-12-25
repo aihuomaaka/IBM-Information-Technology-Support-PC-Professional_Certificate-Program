@@ -13,15 +13,15 @@ An **internal component** is a piece of hardware inside the computer. Common int
 ### Peripherals
 A peripheral is a device which connects to a computer to provide extra functionality. It is used in the transfer of data to or from a computer. Peripherals can be easily connected to and removed from a computer system. Peripherals attach to the computer through a connector. The type of connector varies with the peripheral. Examples include a mouse, keyboard, and printer.
 
-**Categories of peripherals:**
+<u>**Categories of peripherals:**</u>
 - *Input devices* send commands and data to the computer.
 - *Output devices* receive commands from the computer.
 - *Storage devices* are a type of permanent memory for files you want to keep indefinitely.
 
-**Connectors:**
+<u>**Connectors:**</u>
 A connector is the unique end of a plug, jack, or the edge of a card that connects to a port. A connector plugs into an opening on a computer called a port. For example, all desktop computer expansion cards have an internal connector that allows them to connect in a slot to the motherboard.
 
-**Ports:**
+<u>**Ports:**</u>
 A port is the jack or receptacle for a peripheral device to plug into. Ports are standardised for each purpose. Some common ports are Universal Serial Bus (USB) ports and High-Definition Multimedia Interface (HDMI) ports.
 
 ### Input Devices
@@ -87,7 +87,7 @@ If you need to manually install a driver, locate the driver setup program from t
 ### Introduction To E-Readers
 E-readers, also known as electronic readers or e-book readers, are portable devices specifically designed for reading digital books and other text-based content. These specialised devices have revolutionised how people consume written material by providing a paper-like reading experience in a lightweight, portable format.
 
-**Key characteristics of e-readers:**
+<u>**Key characteristics of e-readers:**</u>
 - Dedicated reading devices with specialised displays.
 - Extended battery life measured in weeks, not hours.
 - Lightweight and portable design.
@@ -98,14 +98,14 @@ E-readers, also known as electronic readers or e-book readers, are portable devi
 ### E-Reader Display Technology
 Most e-readers use *electronic ink (E-ink) displays*, which work fundamentally differently from traditional LCD or OLED screens. E-ink displays use microscopic capsules filled with black and white particles that move when an electric field is applied. This technology creates text similar to ink on paper, making it easier on the eyes during long reading sessions.
 
-**Benefits of E-ink displays:**
+<u>**Benefits of E-ink displays:**</u>
 - Excellent readability in bright sunlight.
 - No eye strain from backlighting.
 - Extremely low power consumption.
 - Sharp, clear text display.
 - Paper-like appearance reduces glare.
 
-**Limitations of E-ink:**
+<u>**Limitations of E-ink:**</u>
 - Slower refresh rates unsuitable for video.
 - Limited color capabilities (most are black and white).
 - Cannot display complex graphics effectively.
@@ -114,7 +114,7 @@ Most e-readers use *electronic ink (E-ink) displays*, which work fundamentally d
 ### E-Reader Operating Systems
 Most e-readers run customised, lightweight operating systems designed specifically for reading applications.
 
-**Key OS features:**
+<u>**Key OS features:**</u>
 - Minimal system requirements for extended battery life.
 - Built-in e-book management and organisation.
 - Wireless connectivity for content downloads.
@@ -122,7 +122,7 @@ Most e-readers run customised, lightweight operating systems designed specifical
 - Dictionary and note-taking capabilities.
 - Sleep mode optimisation for power conservation.
 
-**Limited Functionality:**
+<u>**Limited Functionality:**</u>
 E-reader operating systems intentionally limit functionality to focus on reading. Most don't support web browsing, multimedia playback, or third-party applications, ensuring optimal performance for their primary purpose.
 
 ### Popular E-Reader Platforms
@@ -131,16 +131,16 @@ E-reader operating systems intentionally limit functionality to focus on reading
 - Kobo.
 
 ### E-Reader Hardware Components
-- *Processor and memory:*  E-readers use low-power processors sufficient for text display and basic navigation.
-- *Storage:* Built-in storage typically ranges from 4 GB to 32 GB, and many devices support cloud storage integration for accessing larger libraries.
-- *Connectivity:* Most modern e-readers include wifi connectivity for downloading content and syncing reading progress.
-- *Battery technology:* E-readers use lithium-ion batteries optimised for extended use.
+- <u>*Processor and memory:* </u> E-readers use low-power processors sufficient for text display and basic navigation.
+- <u>*Storage:*</u> Built-in storage typically ranges from 4 GB to 32 GB, and many devices support cloud storage integration for accessing larger libraries.
+- <u>*Connectivity:*</u> Most modern e-readers include wifi connectivity for downloading content and syncing reading progress.
+- <u>*Battery technology:*</u> E-readers use lithium-ion batteries optimised for extended use.
 
 ### IT Management Considerations
-- *Content management:* Organisations deploying e-readers must consider content distribution methods, digital rights management, and library integration.
-- *Device configuration:* IT professionals may need to configure wifi settings, user accounts, and content restrictions for organisational deployments.
-- *Security features:* They have limited security capabilities compared to full computing devices.
-- *Support and maintenance:* E-readers require minimal maintenance but may need firmware updates and occasional troubleshooting.
+- <u>*Content management:*</u> Organisations deploying e-readers must consider content distribution methods, digital rights management, and library integration.
+- <u>*Device configuration:*</u> IT professionals may need to configure wifi settings, user accounts, and content restrictions for organisational deployments.
+- <u>*Security features:*</u> They have limited security capabilities compared to full computing devices.
+- <u>*Support and maintenance:*</u> E-readers require minimal maintenance but may need firmware updates and occasional troubleshooting.
 
 ### Advantages Of E-Readers
 - Exceptional battery life for extended use.
@@ -204,16 +204,16 @@ A webcam feeds an image or video in real-time to a network, such as the Internet
 The Internet of Things refers to a network of physical devices embedded with sensors, software, and connectivity that enables them to collect, exchange, and act on data over the Internet.
 
 To make this possible, IoT systems rely on some key components:
-- *Sensors or actuators:* Where the hardware collects data. For example, temperature, motion, light, or perform actions.
-- *Connectivity:* Such as Wi-Fi, Bluetooth, cellular, or other communication methods.
-- *Data processing:* Where local or cloud-based analysis of collected information takes place.
+- <u>*Sensors or actuators:*</u> Where the hardware collects data. For example, temperature, motion, light, or perform actions.
+- <u>*Connectivity:*</u> Such as Wi-Fi, Bluetooth, cellular, or other communication methods.
+- <u>*Data processing:*</u> Where local or cloud-based analysis of collected information takes place.
 - *The user interface* of apps, dashboards, or automated responses.
 
 **The benefits of IoT include:**
-- *Automation:* Where the devices can operate independently, based on programmed conditions.
-- *Remote monitoring:* With real-time access to device status and data from anywhere.
-- *Data analytics:* Where insights from collected information are analysed to improve efficiency.
-- *Integration:* Where the devices work together to create comprehensive smart environments.
+- <u>*Automation:*</u> Where the devices can operate independently, based on programmed conditions.
+- <u>*Remote monitoring:*</u> With real-time access to device status and data from anywhere.
+- <u>*Data analytics:*</u> Where insights from collected information are analysed to improve efficiency.
+- <u>*Integration:*</u> Where the devices work together to create comprehensive smart environments.
 
 **IP-based peripherals** represent a fundamental shift from traditional USB or serial-connected devices to network-connected equipment. These devices receive unique IP addresses and communicate over TCP IP networks, enabling remote management and enhanced functionality. IP-based peripherals need correct network settings such as IP addressing, subnet masks, and gateways. Use WPA3 and HTTPS for security. Many devices also support SNMP for monitoring.
 
@@ -233,7 +233,7 @@ The key IP-based peripherals are *network printers*, for example, modern printer
 
 Smart clothing, in which textiles are embedded with sensors for posture monitoring or muscle activity tracking.
 
-**Wearable Technology Specifications:**
+<u>**Wearable Technology Specifications:**</u>
 Most wearables use Bluetooth Low Energy, or BLE, for efficient connectivity. They include sensors such as accelerometers, gyroscopes, heart rate monitors, and GPS, syncing data through proprietary mobile apps.
 
 In workplace settings, *wearables* integrate with wellness, safety, and productivity
@@ -249,18 +249,18 @@ programs. IT teams must consider privacy, device management, and network securit
 
 *Smart strength training equipment* includes weights and machines with feedback on form and progress.
 
-**Connectivity and IT Considerations:**
+<u>**Connectivity and IT Considerations:**</u>
 - Robust network infrastructure is essential.
 - Smart equipment uses Wi-Fi or Bluetooth to deliver content and connect accessories.
 - Security and bandwidth planning are also critical.
 
-**IoT Integration Principles:**
+<u>**IoT Integration Principles:**</u>
 - Integration involves discovering devices using UPnP, Bonjour, or mDNS.
 - Enabling communication protocols such as MQTT, CoAP, and HTTP or HTTPS.
 - Aggregating data from multiple IoT devices.
 - Interoperability standards ensure device compatibility, for instance, ZigBee, Z-Wave, and Thread.
 
-**Security and Network Architecture:**
+<u>**Security and Network Architecture:**</u>
 - Authenticated devices.
 - Encrypted communications.
 - Updated firmware.

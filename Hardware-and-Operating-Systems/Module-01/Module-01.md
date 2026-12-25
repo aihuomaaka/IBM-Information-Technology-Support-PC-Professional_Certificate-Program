@@ -9,7 +9,7 @@ A computer is a device or system that includes hardware, operating system softwa
 
 <br>
 
-**Classification by size:**
+<u>**Classification by size:**</u>
 **Supercomputers** are the fastest computers and are used for the most complex mathematical and analytical computations.
 
 **Mainframe computers** function “at the speed of business” and are used to perform transactions and more.
@@ -20,7 +20,7 @@ A computer is a device or system that includes hardware, operating system softwa
 
 <br>
 
-**Classification by use:**
+<u>**Classification by use:**</u>
 **General-purpose computers** perform functions such as creating documents, saving files, web conferencing, working online, financial analysis, data analytics, coding, and other multi-function capabilities. Even smartphones can be considered general-purpose computers.
 
 **Special-purpose computers**, which perform defined, limited use functions, include IoT devices such as sensors that report water quality, lights that activate during occupancy, sensors that report building occupancy, and IoT devices that monitor manufacturing processes. Other types of computers include Wi-Fi-enabled appliances, weather stations, alarm systems, and both wired and wireless gaming consoles.
