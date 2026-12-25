@@ -7,28 +7,28 @@ They are positive behaviors and attitudes that you use every day. They enable yo
 - When used well, these skills can enable you to actively listen to clients.
 - When you work with others to resolve problems and diffuse stressful situations.
 
-**When you have strong soft skills:**
-- __Customer service mindset:__ Top priority is providing customers with a positive experience with your company. Use strong communication skills to share information clearly, ask the right questions, and be concise. And strong written communication skills will help as you take notes and document interactions with clients.
+<u>**When you have strong soft skills:**</u>
+- <u>__Customer service mindset:__</u> Top priority is providing customers with a positive experience with your company. Use strong communication skills to share information clearly, ask the right questions, and be concise. And strong written communication skills will help as you take notes and document interactions with clients.
 
-- __Organisation:__ Using notes, messages, emails, and by developing a system to organize your work and access it quickly.
+- <u>__Organisation:__</u> Using notes, messages, emails, and by developing a system to organize your work and access it quickly.
 
-- __Leadership:__ Even when not a manager, you motivate, encourage, and resolve conflicts within your team. You can solve problems. You are the type of person who uses critical thinking skills to figure out a problem, and you explore the problem until a resolution is found.
+- <u>__Leadership:__</u> Even when not a manager, you motivate, encourage, and resolve conflicts within your team. You can solve problems. You are the type of person who uses critical thinking skills to figure out a problem, and you explore the problem until a resolution is found.
 
-- __Flexible and Adaptable:__ Being open to new ideas, changing direction quickly, and learning new strategies.
+- <u>__Flexible and Adaptable:__</u> Being open to new ideas, changing direction quickly, and learning new strategies.
 
 ### Technical Support Professionalism
-- __Appearance:__ Specific policies on dress or appearance may differ, but generally will include that you be clean and work gear is well kept and in working order, and follow any company guidelines for uniforms or dress code. Remain positive and confident when providing technical support.
+- <u>__Appearance:__</u> Specific policies on dress or appearance may differ, but generally will include that you be clean and work gear is well kept and in working order, and follow any company guidelines for uniforms or dress code. Remain positive and confident when providing technical support.
 
-- __Being Judgemental:__ Avoid being judgemental. Do not focus on a customer’s technical knowledge or their personal life. This will only delay you in resolving their issue and create negative feelings toward you or your company.
+- <u>__Being Judgemental:__</u> Avoid being judgemental. Do not focus on a customer’s technical knowledge or their personal life. This will only delay you in resolving their issue and create negative feelings toward you or your company.
 
-- __Being On Time:__ When you arrive late to a technical support appointment, customers feel disrespected and form a negative impression of you and your company. To avoid these negative responses, always: arrive on time, respond in a timely manner, and get things done when you say you will.
+- <u>__Being On Time:__</u> When you arrive late to a technical support appointment, customers feel disrespected and form a negative impression of you and your company. To avoid these negative responses, always: arrive on time, respond in a timely manner, and get things done when you say you will.
 
-- __Distractions:__ Customers expect technical support employees to focus on the problem until it is resolved. Even if there is a necessary lag in the solution you are applying, it creates a negative impression when you do something else or appear idle. This is especially true if a customer does not understand a resolution’s required steps and delays.
+- <u>__Distractions:__</u> Customers expect technical support employees to focus on the problem until it is resolved. Even if there is a necessary lag in the solution you are applying, it creates a negative impression when you do something else or appear idle. This is especially true if a customer does not understand a resolution’s required steps and delays.
 
-- __Confidentiality:__ Technical support employees are exposed to sensitive information about the companies and customers they support. When this happens, data confidentiality must be maintained. You or the company you work for may be fired or
+- <u>__Confidentiality:__</u> Technical support employees are exposed to sensitive information about the companies and customers they support. When this happens, data confidentiality must be maintained. You or the company you work for may be fired or
 fined if you reveal sensitive information—even accidentally. Be sure to get express written consent before removing or sharing any data, even when doing so is for business purposes.
 
-- __Maintain Communication:__ Customers will feel you are not communicating if you do
+- <u>__Maintain Communication:__</u> Customers will feel you are not communicating if you do
 not communicate the expected information on time. Sometimes, maintaining timely communication is enough to create a satisfied customer, even when an issue is not resolved and requires escalation. When providing technical support, use relevant and empathetic explanations, and if a customer is upset, remain calm, even if you need to take a break to compose yourself. It is best practice to explain technical issues with clear language. Avoid slang or specialised terms. Follow up with the customer to ensure that their issue was actually resolved.
 
 ### Security Responsibilities Of A Tech Support Agent
@@ -60,7 +60,7 @@ Common social engineering tactics you may encounter as a support agent is outlin
 
 - Lock screens and log out of sessions. When stepping away from your workstation, lock your screen. After completing a remote support session, ensure the session is fully closed and not left open in the background.
 
-**Handling sensitive data responsibly**
+<u>**Handling sensitive data responsibly:**</u>
 - Access only the information you need to resolve the ticket.
 - Never copy or save user data outside of authorised systems.
 - Follow your organisation's data retention and disposal policies.
@@ -85,15 +85,15 @@ The technical support landscape has changed significantly in recent years. Along
 **AI copilot** tools are software assistants built into ticketing and support platforms. They use machine learning and large language models to help support agents handle tickets faster and more accurately.
 
 **What AI Copilot Tools Can Do:**
-- __Ticket summarization:__ When a ticket arrives with a long thread of customer messages, AI can instantly summarize the key issue, saving the agent time before they even begin troubleshooting.
+- <u>__Ticket summarization:__</u> When a ticket arrives with a long thread of customer messages, AI can instantly summarize the key issue, saving the agent time before they even begin troubleshooting.
 
-- __Resolution suggestions:__ Based on similar past tickets, AI tools can recommend possible solutions. The agent reviews the suggestion and decides whether it applies to the current situation.
+- <u>__Resolution suggestions:__</u> Based on similar past tickets, AI tools can recommend possible solutions. The agent reviews the suggestion and decides whether it applies to the current situation.
 
-- __Response drafting:__ AI can generate a first draft of a customer reply based on the ticket content. The agent reviews, adjusts, and sends it — reducing the time spent writing from scratch.
+- <u>__Response drafting:__</u> AI can generate a first draft of a customer reply based on the ticket content. The agent reviews, adjusts, and sends it — reducing the time spent writing from scratch.
 
-- __Sentiment detection:__ Some tools can detect when a customer is frustrated or upset based on the language they use in their messages. This helps agents prioritize urgent or emotionally charged tickets.
+- <u>__Sentiment detection:__</u> Some tools can detect when a customer is frustrated or upset based on the language they use in their messages. This helps agents prioritize urgent or emotionally charged tickets.
 
-- __Knowledge base search:__ Instead of manually searching through documentation, agents can ask the AI a question in plain language and receive relevant articles or steps directly.
+- <u>__Knowledge base search:__</u> Instead of manually searching through documentation, agents can ask the AI a question in plain language and receive relevant articles or steps directly.
 
 ### Common AI Tools On Enterprise Support Desks
 | Tools | Platforms | Key Features |
@@ -113,25 +113,25 @@ The technical support landscape has changed significantly in recent years. Along
 </figure>
 
 ### What AI Tools Do Not Replace
-- __Empathy and patience:__ Customers in distress need a human who understands their frustration.
+- <u>__Empathy and patience:__</u> Customers in distress need a human who understands their frustration.
 
-- __Complex troubleshooting:__ Multi-layered technical problems require human reasoning and experience.
+- <u>__Complex troubleshooting:__</u> Multi-layered technical problems require human reasoning and experience.
 
-- __Judgment calls:__ Deciding when to escalate, when to waive a policy, or how to handle an unusual situation requires human discretion.
+- <u>__Judgment calls:__</u> Deciding when to escalate, when to waive a policy, or how to handle an unusual situation requires human discretion.
 
-- __Relationship building:__ Long-term trust between a support team and its customers comes from genuine human interaction.
+- <u>__Relationship building:__</u> Long-term trust between a support team and its customers comes from genuine human interaction.
 
 ### What is the purpose of a performance evaluation?
 A performance evaluation is a chance for your supervisor to review how you, the employee, are doing on the job. A performance evaluation cycle involves: defining performance evaluations, recording performance, evaluating performance, and providing feedback.
 
-**You will be evaluated if you:**
-- are accomplishing responsibilities.
-- have good decision-making skills.
-- are productive.
-- provide good customer service.
-- have good work ethics.
-- have great communication skills.
-- achieve your set goals.
+<u>**You will be evaluated if you:**</u>
+- Are accomplishing responsibilities.
+- Have good decision-making skills.
+- Are productive.
+- Provide good customer service.
+- Have good work ethics.
+- Have great communication skills.
+- Achieve your set goals.
 
 ### Benefits Of Performance Evaluation
 - They are an opportunity for you to know how you’re performing in your role, ask questions, and make any corrections if there was a misunderstanding about the role.
@@ -177,7 +177,7 @@ A performance evaluation is a chance for your supervisor to review how you, the 
 - A certification shows that someone has a specialization in the field, even if he
 or she doesn’t have on-the-job experience.
 
-**Some beginner-level certificates available are:**
+<u>**Some beginner-level certificates available are:**</u>
 - CompTIA IT Fundamentals (ITF+) certification.
 - CompTIA A+ certification.
 - CompTIA Network+ certification.

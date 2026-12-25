@@ -21,24 +21,24 @@ capabilities:
 - **Multiple channels** of customer access, such as by telephone or online forms.
 - **Reporting system** performance of metrics such as: response time, volume, and customer satisfaction.
 
-**The lifecycle of a ticket:**
+<u>**The lifecycle of a ticket:**</u>
 - Ticket creation.
 - Ticket Assignment and start ticket issue.
 - Resolving the ticket issue.
 - Close the ticket.
 
 ### Common Features Of Ticketing Systems
-**Omnichannel support:** The ability to generate tickets from different channels (email,social media, live chat, and phone). Many times, the resolution of a ticket can involve more than one channel, so consolidation of these communications in one place is important. This preserves issue specifics, customer conversations, and customer profiles in one ticket document. <br>
+<u>**Omnichannel support:**</u> The ability to generate tickets from different channels (email,social media, live chat, and phone). Many times, the resolution of a ticket can involve more than one channel, so consolidation of these communications in one place is important. This preserves issue specifics, customer conversations, and customer profiles in one ticket document. <br>
 
-**Ticket routing:** The ability to assign tickets to agents or departments. Tickets can be categorized based on date, ticket type, customer, and issue specifics. Tickets are then tagged with this information. This becomes part of the ticket and may trigger automatic processes, such as routing and customer communication. Based on categorization, tickets are then routed to the appropriate agent. <br>
+<u>**Ticket routing:**</u> The ability to assign tickets to agents or departments. Tickets can be categorized based on date, ticket type, customer, and issue specifics. Tickets are then tagged with this information. This becomes part of the ticket and may trigger automatic processes, such as routing and customer communication. Based on categorization, tickets are then routed to the appropriate agent. <br>
 
-**Ticket categorisation and tagging:** Where the ticket can be classified and sorted by issue to enable routing to a particular specialist. <br>
+<u>**Ticket categorisation and tagging:**</u> Where the ticket can be classified and sorted by issue to enable routing to a particular specialist. <br>
 
-**Tracking and management:** Where the ticket contains a processing trail. The ticketing system provides analytics for the organisation to see how the tickets are spread out, for example by alert level, ticket status, or the group requesting the helpdesk support. With the ability to aggregate and report ticket information, you can also investigate what works and areas of improvement in process improvement, performance metrics, and resource management. <br>
+<u>**Tracking and management:**</u> Where the ticket contains a processing trail. The ticketing system provides analytics for the organisation to see how the tickets are spread out, for example by alert level, ticket status, or the group requesting the helpdesk support. With the ability to aggregate and report ticket information, you can also investigate what works and areas of improvement in process improvement, performance metrics, and resource management. <br>
 
-**Knowledge base management:** Where issues solved in past tickets can be used as a resource for addressing similar new tickets. Knowledge base systems that help customers by summarising and storing large amounts of information in searchable, linked databases. Knowledge bases can also assist agents to find resources for customers, and knowledge bases require updates to keep content relevant. <br>
+<u>**Knowledge base management:**</u> Where issues solved in past tickets can be used as a resource for addressing similar new tickets. Knowledge base systems that help customers by summarising and storing large amounts of information in searchable, linked databases. Knowledge bases can also assist agents to find resources for customers, and knowledge bases require updates to keep content relevant. <br>
 
-**Automation:** The ability of the system to automatically perform tasks like route tickets, send emails, or create alerts. Automation can help in assigning tickets, sending responses to customers and team members, escalating issues based on severity, and pulling customer data to address specific needs. Automation reduces time spent on repetitive tasks and menial work, making agents more engaged and productive.
+<u>**Automation:**</u> The ability of the system to automatically perform tasks like route tickets, send emails, or create alerts. Automation can help in assigning tickets, sending responses to customers and team members, escalating issues based on severity, and pulling customer data to address specific needs. Automation reduces time spent on repetitive tasks and menial work, making agents more engaged and productive.
 
 ### What Should Companies Look For In A Ticketing System?
 - The system should be straightforward to make the most of an agent's time.
@@ -48,13 +48,13 @@ capabilities:
 - Enable and foster internal team collaboration.
 
 ### Types Of Ticketing Systems
-**Cloud-based:** Cloud-based systems are hosted on a vendor's server, and the benefits are setting up and maintaining the system is easy, as the vendor does most of the work, they are highly scalable, the vendor handles the required growth, and cloud-based systems are also available to anyone connected to the internet. Concerns about cloud-based systems are that you must rely on the vendor to address malfunctions or bugs, an internet connection is always required, and customisation is limited and must be performed by the vendor. <br>
+<u>**Cloud-based:**</u> Cloud-based systems are hosted on a vendor's server, and the benefits are setting up and maintaining the system is easy, as the vendor does most of the work, they are highly scalable, the vendor handles the required growth, and cloud-based systems are also available to anyone connected to the internet. Concerns about cloud-based systems are that you must rely on the vendor to address malfunctions or bugs, an internet connection is always required, and customisation is limited and must be performed by the vendor. <br>
 
-**Self-hosted:** A self-hosted system is licensed software that runs on your company's server. The benefits include complete control of data and security, and in running your own instance of the software, it can be more flexible to meet business needs. The concerns include the initial investment in servers, infrastructure, and developers, server maintenance is also an in-house cost, your company's developers must perform system updates and fixes, and your company must back up the system. <br>
+<u>**Self-hosted:**</u> A self-hosted system is licensed software that runs on your company's server. The benefits include complete control of data and security, and in running your own instance of the software, it can be more flexible to meet business needs. The concerns include the initial investment in servers, infrastructure, and developers, server maintenance is also an in-house cost, your company's developers must perform system updates and fixes, and your company must back up the system. <br>
 
-**Open source:** Open-source systems are basic code that is easily modified by your company's developers, their benefits include, the cost of the software is free or mostly free, access to the code base makes it more customizable for your needs, and open-source software often has a sizable developer community. The concerns include, your company's developers need to be knowledgeable about setting up and maintaining the software, the timeline for initial development and rollout can be extended, and your company has total responsibility for updating and maintaining the system. <br>
+<u>**Open source:**</u> Open-source systems are basic code that is easily modified by your company's developers, their benefits include, the cost of the software is free or mostly free, access to the code base makes it more customizable for your needs, and open-source software often has a sizable developer community. The concerns include, your company's developers need to be knowledgeable about setting up and maintaining the software, the timeline for initial development and rollout can be extended, and your company has total responsibility for updating and maintaining the system. <br>
 
-**Enterprise:** Enterprise systems are the big guns used by large companies and offer managing system assets and advanced reporting capabilities, 24-hour availability of vendor support for your company or your customers, and a high level of customisation by the vendor to meet the needs of larger enterprises. The concerns include cost and a more capable system is necessarily more complex and may require additional operator training.
+<u>**Enterprise:**</u> Enterprise systems are the big guns used by large companies and offer managing system assets and advanced reporting capabilities, 24-hour availability of vendor support for your company or your customers, and a high level of customisation by the vendor to meet the needs of larger enterprises. The concerns include cost and a more capable system is necessarily more complex and may require additional operator training.
 
 ### Examples Of Ticketing Systems
 - Spiceworks.
@@ -71,11 +71,11 @@ capabilities:
 ITSM, or Information Technology (IT) Service Management, is all of the processes, activities, technologies, and people that are part of an organisation. ITSM is the strategy that organisations use to manage IT services for their clients. ITSM includes the tools to manage IT services, which allow control and oversight of an organisation’s IT infrastructure.
 
 **Popular ITSM frameworks for many businesses include these common elements:**
-- **Strategy**: Which includes assessing and planning services for an organisation.
-- **Design**: including creating and structuring IT services.
-- **Management**: Which is implementing the management of projects, knowledge, and assets.
-- **Operation**: Which includes managing issues and problems with services.
-- **Improvement**: Which involves continuous reviewing and evaluating of services and processes.
+- <u>**Strategy:**</u> Which includes assessing and planning services for an organisation.
+- <u>**Design:**</u> including creating and structuring IT services.
+- <u>**Management:**</u> Which is implementing the management of projects, knowledge, and assets.
+- <u>**Operation:**</u> Which includes managing issues and problems with services.
+- <u>**Improvement:**</u> Which involves continuous reviewing and evaluating of services and processes.
 
 ### ITSM Frameworks
 - ITIL.
@@ -86,11 +86,11 @@ ITSM, or Information Technology (IT) Service Management, is all of the processes
 
 **ITIL, or the Information Technology Infrastructure Library**, is a standardised set of detailed processes and practices for IT activities that focus on aligning IT services with business objectives. ITIL stages include:
 
-- *Service strategy:* Which focuses on the service lifecycle, like how to design, develop, and implement ITSM.
-- *Service design:* Which focuses on designing services and processes.
-- *Service transition:* Which focuses on how to balance new or changing services.
-- *Service operation:* Which focuses on ensuring services are running smoothly and reliably.
-- *Continual service improvement:* Which focuses on the continuous, iterative, agile process of product and service improvement.
+- <u>*Service strategy:*</u> Which focuses on the service lifecycle, like how to design, develop, and implement ITSM.
+- <u>*Service design:*</u> Which focuses on designing services and processes.
+- <u>*Service transition:*</u> Which focuses on how to balance new or changing services.
+- <u>*Service operation:*</u> Which focuses on ensuring services are running smoothly and reliably.
+- <u>*Continual service improvement:*</u> Which focuses on the continuous, iterative, agile process of product and service improvement.
 
 <br>
 
@@ -156,24 +156,24 @@ ITIL - which stands for Information Technology Infrastructure Library - is a fra
 
 ### ITIL v3
 The course introduces ITIL through its five service lifecycle stages:
-- *Service Strategy:* Defining what services to offer and why.
-- *Service Design:* Planning how services will be built and delivered.
-- *Service Transition:* Managing changes and moving services into production.
-- *Service Operation:* Running and supporting services day to day.
-- *Continual Service Improvement:* Identifying and acting on improvement opportunities.
+- <u>*Service Strategy:*</u> Defining what services to offer and why.
+- <u>*Service Design:*</u> Planning how services will be built and delivered.
+- <u>*Service Transition:*</u> Managing changes and moving services into production.
+- <u>*Service Operation:*</u> Running and supporting services day to day.
+- <u>*Continual Service Improvement:*</u> Identifying and acting on improvement opportunities.
 
 ### What Changed In ITIL 4
 ITIL v4 introduced the Service Value System (SVS) - a more flexible model designed to work alongside modern approaches such as Agile, DevOps, and Lean. ITIL 4 requires that every service and practice is considered through four dimensions:
-- *Organizations and People:* he roles, culture, and skills involved.
-- *Information and Technology:* The data, tools, and systems used.
-- *Partners and Suppliers:* External relationships and contracts.
-- *Value Streams and Processes:* The activities that create value for customers.
+- <u>*Organizations and People:*</u> he roles, culture, and skills involved.
+- <u>*Information and Technology:*</u> The data, tools, and systems used.
+- <u>*Partners and Suppliers:*</u> External relationships and contracts.
+- <u>*Value Streams and Processes:*</u> The activities that create value for customers.
 
 **The 34 ITIL v4 practices**
 ITIL v3 used the term **"processes."** ITIL 4 replaced this with **"practices"** - a broader term that includes people, tools, and processes together. There are 34 practices in ITIL v4, organised into three categories:
-- *General management practices:* Such as risk management and knowledge management.
-- *Service management practices:* Such as incident management and service desk.
-- *Technical management practices:* Such as deployment management and infrastructure management.
+- <u>*General management practices:*</u> Such as risk management and knowledge management.
+- <u>*Service management practices:*</u> Such as incident management and service desk.
+- <u>*Technical management practices:*</u> Such as deployment management and infrastructure management.
 
 ### Key Differences At A Glance
 | Area | ITIL v3 | ITIL v4 |
@@ -238,7 +238,7 @@ Troubleshooting is a systematic approach to problem-solving that is often used t
 
 <br>
 
-**Identify the problem:**
+<u>**Identify the problem:**</u>
 - Gather information.
 - Question users.
 - Identify symptoms.
@@ -246,39 +246,39 @@ Troubleshooting is a systematic approach to problem-solving that is often used t
 - Duplicate the problem.
 - Approach multiple problems individually.
 
-**Research:**
+<u>**Research:**</u>
 - Knowledge Base.
   
-**Establish a theory of probable cause:**
+<u>**Establish a theory of probable cause:**</u>
 - Question the obvious.
 - Consider more than one approach.
 
-**Test the theory to determine the cause:**
+<u>**Test the theory to determine the cause:**</u>
 - Are you successful?
 - More research and testing may be required.
 
-**Establish a plan of action:**
+<u>**Establish a plan of action:**</u>
 - Some fixes may require reboots and downtime.
 - May require downloading software or patches.
 - Test in staging environment.
 - Back up data.
 - May require approval.
 
-**Implement the solution or escalate:**
+<u>**Implement the solution or escalate:**</u>
 - Run scripts.
 - Update systems or software.
 - Update configuration files.
 
-**Verify full system functionality and, implement preventive measures:**
+<u>**Verify full system functionality and, implement preventive measures:**</u>
 - Ask users to test functionality.
 - Consider other servers or devices.
 
-**Document findings or lessons learned, actions, and outcomes:**
+<u>**Document findings or lessons learned, actions, and outcomes:**</u>
 - Fully document your research, theories, changes, and updates.
 - Add information to knowledge base.
 - Useful if unintended consequences appear.
 
-### Cheat Sheet For Logging A Ticket:
+### Cheat Sheet For Logging A Ticket
 - Note the customer’s name and contact information.
 - Include the ticket or issue number and the date the ticket was created.
 - Document the complete details of the problem or issue.

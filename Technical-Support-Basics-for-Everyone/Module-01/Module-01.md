@@ -51,7 +51,7 @@ Technical support do all that customer service does and go even further. They li
 - IT help desk support specialist.
 - Desktop/IT support analyst.
 
-**People who succeed have:**
+<u>**People who succeed have:**</u>
 - Good customer service skills.
 - Strong critical thinking skills.
 - A deep interest in new and developing technology.
@@ -123,7 +123,7 @@ It is similar to traditional infrastructure, but it allows users to access servi
 ### Additional Reading: Supporting Cloud-Based Environments
 Here, the focus is on what it means to provide technical support in cloud-based and hybrid environments.
 
-**How cloud environments differ from traditional setups:**
+<u>**How cloud environments differ from traditional setups:**</u>
 In a traditional on-premises environment, most hardware and software are physically located within the organization's building. When something goes wrong, a support agent can often walk over to the affected machine or server.
 
 In a cloud-based environment, the infrastructure is hosted remotely by a third-party provider. Users access applications and data over the internet. This changes how support is delivered in several important ways:
@@ -145,15 +145,15 @@ In a cloud-based environment, the infrastructure is hosted remotely by a third-p
 </figure>
 
 **Common cloud support scenarios**
-1. __Access and login problems:__ Expired passwords, multi-factor authentication (MFA) issues, or account provisioning errors can cause a user to be locked out of cloud applications. This is a frequent source of level 1 tickets.
+1. <u>__Access and login problems:__</u> Expired passwords, multi-factor authentication (MFA) issues, or account provisioning errors can cause a user to be locked out of cloud applications. This is a frequent source of level 1 tickets.
 
-2. __Application performance issues:__ A slow and unresponsive application may be caused by the user's internet connection, the cloud provider's service, or the application configuration. One way to troubleshoot is by perusing the provider's status page.
+2. <u>__Application performance issues:__</u> A slow and unresponsive application may be caused by the user's internet connection, the cloud provider's service, or the application configuration. One way to troubleshoot is by perusing the provider's status page.
 
-3. __Data sync and file access issues:__ Working with cloud storage applications can result in syncing errors. This is most often caused by connectivity issues, storage limits, or conflicts between versions.
+3. <u>__Data sync and file access issues:__</u> Working with cloud storage applications can result in syncing errors. This is most often caused by connectivity issues, storage limits, or conflicts between versions.
 
-4. __Software-as-a-service (SaaS) Configuration:__ Organisations using Saas applications like M365, Google Workspace, Salesforce, etc., may encounter issues like helping with settings, permissions, and integrating between these tools.
+4. <u>__Software-as-a-service (SaaS) Configuration:__</u> Organisations using Saas applications like M365, Google Workspace, Salesforce, etc., may encounter issues like helping with settings, permissions, and integrating between these tools.
 
-5. __Hybrid environment challenges:__ Many organisations use both on-premises and cloud-based systems. An issue that can be encountered here is on-premises credentials not working with a cloud-based application.
+5. <u>__Hybrid environment challenges:__</u> Many organisations use both on-premises and cloud-based systems. An issue that can be encountered here is on-premises credentials not working with a cloud-based application.
 
 #### Key terms to know
 | Term | Meaning|
@@ -175,10 +175,10 @@ In a cloud-based environment, the infrastructure is hosted remotely by a third-p
 </figure>
 
 #### Tools used for cloud support
-- __Admin portals:__ help agents manage user accounts and permissions ( Microsoft 365 Admin Center or Google Admin Console).
+- <u>__Admin portals:__</u> help agents manage user accounts and permissions ( Microsoft 365 Admin Center or Google Admin Console).
 
-- __Remote access tools:__ connect agents to a user's device when the issue is on their end.
+- <u>__Remote access tools:__</u> connect agents to a user's device when the issue is on their end.
 
-- __Cloud provider status pages:__ help agents check for outages or service disruptions before they spend time troubleshooting.
+- <u>__Cloud provider status pages:__</u> help agents check for outages or service disruptions before they spend time troubleshooting.
 
-- __Ticketing systems:__ log and track cloud-related support requests, just as they would for traditional issues.
+- <u>__Ticketing systems:__</u> log and track cloud-related support requests, just as they would for traditional issues.
